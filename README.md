@@ -32,7 +32,6 @@ Batchfile    0 secs          ░░░░░░░░░░░░░░░░░
 
 <!--END_SECTION:waka-->
 
-### Developer Status
 [![Discord Presence](https://lanyard.cnrad.dev/api/446062588631973888)](https://discord.com/users/446062588631973888)
 
 <h2></h2>
