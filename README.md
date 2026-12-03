@@ -2,7 +2,7 @@
 
 <img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=50&pause=1000&color=000000&center=true&vCenter=true&width=800&height=120&lines=haktann" />
 
-</div>
+<h2></h2>
 
 ### 🌐 Contact With Me
 <a href="https://discord.com/users/446062588631973888" target="_blank">
