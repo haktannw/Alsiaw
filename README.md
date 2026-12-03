@@ -5,7 +5,7 @@
 <h2></h2>
 
 
-### 💻 Tech Stack
+
 <div>
     <img src="https://skillicons.dev/icons?i=js,ts,nextjs,nodejs" /><br/>
     <img src="https://skillicons.dev/icons?i=mongodb" />
