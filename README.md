@@ -3,7 +3,7 @@
 <img src="https://readme-typing-svg.herokuapp.com/?font=Fira+Code&weight=500&size=40&pause=1000&color=3F00F7&center=true&vCenter=true&random=false&width=600&height=100&lines=Hi,+I%27m+Alsia+%F0%9F%91%8B;" />
 
 <div align="center">
-    <img src="https://komarev.com/ghpvc/?username=haktanncolor=blue"/>
+    <img src="https://komarev.com/ghpvc/?username=Alsiawcolor=blue"/>
 </div>
 
 <h2></h2>
@@ -18,7 +18,6 @@
 ### 💻 Tech Stack
 <div>
     <img src="https://skillicons.dev/icons?i=js,ts,nextjs,nodejs" /><br/>
-    <img src="https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,vite" /><br/>
     <img src="https://skillicons.dev/icons?i=mongodb" />
 </div>
 
