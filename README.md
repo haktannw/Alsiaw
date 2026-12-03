@@ -4,12 +4,6 @@
 
 <h2></h2>
 
-### 🌐 Contact With Me
-<a href="https://discord.com/users/446062588631973888" target="_blank">
-    <img src="https://raw.githubusercontent.com/tandpfun/skill-icons/main/icons/Discord.svg" width="40px">
-
-
-<h2></h2>
 
 ### 💻 Tech Stack
 <div>
