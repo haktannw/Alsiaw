@@ -2,9 +2,6 @@
   
 
 
-<div align="center">
-    <img src="https://komarev.com/ghpvc/?username=haktanncolor=blue"/>
-</div>
 
 <h2></h2>
 
