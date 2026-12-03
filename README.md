@@ -32,6 +32,8 @@ Batchfile    0 secs          ░░░░░░░░░░░░░░░░░
 
 <!--END_SECTION:waka-->
 
+<h2></h2>
+
 [![Discord Presence](https://lanyard.cnrad.dev/api/446062588631973888)](https://discord.com/users/446062588631973888)
 
 <h2></h2>
