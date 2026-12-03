@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=50&pause=1000&color=000000&center=true&vCenter=true&width=800&height=120&lines=haktann" />
+<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&weight=700&size=50&pause=1000&color=3F00F7&center=true&vCenter=true&width=800&height=120&lines=haktann" />
 
 <h2></h2>
 
